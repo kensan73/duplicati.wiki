@@ -11,3 +11,16 @@ returned back (via postman):
     <result>Error</result>
     <current_api_version>1.3</current_api_version>
 </response>
+
+good response:
+<response>
+ <action>user/get_session_token</action>
+ <session_token>
+  01234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+
+ </session_token>
+ <secret_key>9316931</secret_key>
+ <time>1359061000.8125</time>
+ <result>Success</result>
+ <current_api_version>1.0</current_api_version>
+</response>
